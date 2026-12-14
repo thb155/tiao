@@ -1,0 +1,14 @@
+{
+  "name": "跳一跳",
+  "short_name": "跳一跳",
+  "description": "按住蓄力、松手起跳的小游戏",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8ead6",
+  "theme_color": "#f8ead6",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
